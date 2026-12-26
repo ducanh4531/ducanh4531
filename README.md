@@ -1,7 +1,7 @@
 # Hi there, I'm Duc Anh Le (Anton) 👋
 
-**Frontend Engineer (React / TypeScript) → Building Full-Stack TS & Applied AI · Open to Remote**  
-📍 Da Nang, Vietnam · React · TypeScript · Next.js · Node.js · PostgreSQL · Vercel AI SDK
+**Frontend Engineer (React / TypeScript) → Building Full-Stack Java & Applied AI · Open to Remote**  
+📍 Da Nang, Vietnam · React · TypeScript · Next.js · Java 21 · Spring Boot · PostgreSQL
 
 <p align="left">
   <a href="https://ducanhdev.vercel.app">
@@ -28,7 +28,7 @@ I'm a **Frontend Engineer** based in Da Nang, Vietnam, with **3+ years of fronte
 
 - Currently configuring enterprise core insurance workflows, business rules, and domain data models at **FPT Software** (US client).
 - Previously built UK enterprise web modules in **React, TypeScript, Next.js, and Redux Toolkit** at **FPT Software**, and delivered UI enhancements & GTM/Google Ads onboarding for 1,000+ sites at **TDCX** (Kuala Lumpur).
-- Actively expanding into **Full-Stack TypeScript** (**Node.js, PostgreSQL, Drizzle, Zod, Vitest, Docker**) and practical **Vercel AI SDK** integration in Q1 2027.
+- Actively building production backend skills in **Java 21, Spring Boot, PostgreSQL, Flyway, Docker, AWS**, and practical **Vercel AI SDK** integration in H1 2027.
 
 ## Tech Stack
 
@@ -36,7 +36,7 @@ I'm a **Frontend Engineer** based in Da Nang, Vietnam, with **3+ years of fronte
 | :--- | :--- |
 | **Frontend Core** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=1E2538) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=1E2538) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-4E74E6?style=flat-square) |
 | **UI & Workflow** | ![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795?style=flat-square&logo=chakraui&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Git](https://img.shields.io/badge/Git_%26_GitHub-F05032?style=flat-square&logo=git&logoColor=white) `Reusable Components` · `Agile / Scrum` |
-| **Building in 2027 (Backend & AI)** | ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) `Drizzle ORM` · `Zod` · `Vitest` · `Vercel AI SDK` · `AWS Deployment` |
+| **Building in 2027 (Java Backend & AI)** | ![Java 21](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) `Spring Data JPA` · `Flyway` · `Spring Security (JWT)` · `JUnit 5 & Testcontainers` · `Vercel AI SDK` · `AWS` |
 
 ## Experience Highlights
 
@@ -51,8 +51,8 @@ I'm a **Frontend Engineer** based in Da Nang, Vietnam, with **3+ years of fronte
 
 ## Projects & Notes
 
-- 🌐 **[Portfolio & Personal Study Hub](https://ducanhdev.vercel.app)** — Next.js 14 & Chakra UI portfolio with organized personal study notes on TypeScript, Vercel AI SDK, and System Design.
-- 🚧 **2027 Full-Stack TS + AI Flagship (`ts-fullstack-ai-lab-2027`)** — Starting Jan 2027: evolving from Node.js + Drizzle + PostgreSQL + Zod + Vitest API into a deployed Next.js + AI SDK web app.
+- 🌐 **[Portfolio & Personal Study Hub](https://ducanhdev.vercel.app)** — Next.js 14 & Chakra UI portfolio with organized personal study notes on Java 21, Spring Boot, TypeScript, Vercel AI SDK, and System Design.
+- 🚧 **2027 Full-Stack Java + AI Flagship (`java-spring-lab-2027`)** — Starting Jan 2027: evolving from a Java 21 + Spring Boot + PostgreSQL/Flyway + Testcontainers API into a deployed 2-tier Full-Stack Java + Next.js TS & AI web app on AWS.
 
 ## Certifications
 
@@ -61,5 +61,5 @@ I'm a **Frontend Engineer** based in Da Nang, Vietnam, with **3+ years of fronte
 
 ## Let's Connect
 
-Open to **Mid Frontend Engineer (React / TypeScript)** and **Full-Stack TypeScript** opportunities (Remote or Da Nang).  
+Open to **Mid Frontend Engineer (React / TypeScript)** and **Full-Stack (React / TypeScript + Java / Spring Boot)** opportunities (Remote or Da Nang).  
 🌐 [ducanhdev.vercel.app](https://ducanhdev.vercel.app) · 💼 [linkedin.com/in/ducanhle1794](https://www.linkedin.com/in/ducanhle1794) · ✉️ [ducanhle1794@gmail.com](mailto:ducanhle1794@gmail.com)
