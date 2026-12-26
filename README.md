@@ -24,7 +24,7 @@
 
 ## About Me
 
-I'm a **Frontend Engineer** based in Da Nang, Vietnam, with **~3 years of web development experience** (**React, TypeScript, Next.js**) and **4+ years of prior software deployment, data analysis, and technical support** across Vietnam and Malaysia.
+I'm a **Frontend Engineer** based in Da Nang, Vietnam, with **3+ years of frontend and web development experience** (**React, TypeScript, Next.js**) and **5+ years of earlier software deployment leadership** across Vietnam and Malaysia.
 
 - Currently configuring enterprise core insurance workflows, business rules, and domain data models at **FPT Software** (US client).
 - Previously built UK enterprise web modules in **React, TypeScript, Next.js, and Redux Toolkit** at **FPT Software**, and delivered UI enhancements & GTM/Google Ads onboarding for 1,000+ sites at **TDCX** (Kuala Lumpur).
@@ -42,12 +42,12 @@ I'm a **Frontend Engineer** based in Da Nang, Vietnam, with **~3 years of web de
 
 - **FPT Software — Software Engineer (Enterprise Insurance Platform)** *(May 2025 – Present, Da Nang)*  
   Configuring core insurance workflows, business rules, and domain data models on an enterprise low-code platform for a US-based client.
-- **FPT Software — Frontend Developer** *(Jan 2024 – May 2025, Da Nang)*  
+- **FPT Software — Frontend Developer** *(Apr 2024 – May 2025, Da Nang)*  
   Built user-facing web modules with React, TypeScript, Next.js, and Redux Toolkit, integrating reusable UI components with REST APIs for a UK enterprise client.
-- **TDCX — Frontend Developer & Customer Success Specialist** *(Feb 2022 – Mar 2024, Kuala Lumpur)*  
+- **TDCX — Frontend Developer** *(Feb 2022 – Mar 2024, Kuala Lumpur)*  
   Implemented loading states and UI improvements on an ads conversion dashboard and onboarded 1,000+ websites using Google Ads & Google Tag Manager.
-- **Earlier Roles (2016 – 2022 · Vietnam & Malaysia)**  
-  Software Deployment at **OneNET JSC** (Hospital Information & Viet Duc Blood Bank systems), Data Analyst at **ITBS Business Solutions** (Kuala Lumpur), and Customer Success Specialist at **Teleperformance** (Penang).
+- **OneNET JSC — Software Deployment Lead & Software Deployment** *(Sep 2016 – Jan 2022, Hanoi)*  
+  Led deployment of the Blood Bank web system at Vietnam–Germany (Viet Duc) Hospital (Dec 2019 – Jan 2022) and implemented Hospital Management Systems across northern Vietnam hospitals (Sep 2016 – Nov 2019).
 
 ## Projects & Notes
 
